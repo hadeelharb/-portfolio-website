@@ -1,2 +1,12 @@
-# -portfolio-website
-Personal portfolio website showcasing my front-end projects and skills.
+# Portfolio Website
+
+This is my personal portfolio website built using HTML, CSS
+## Features
+- Responsive design
+- Project showcase
+- Clean UI
+
+## Technologies Used
+- HTML5
+- CSS3
+- SaaS
